@@ -34,19 +34,19 @@ This next example displays the COM interfaces that SpVoice supports (within the 
 
 # Programmer's Guide
 
-* The Least You Need to Know about COM - how not to crash the JVM or lock your process
-* COM Data Types in Scriptom - supported types and conversions in Java, VB6, and VB.NET
-* COM Methods and Properties in Scriptom - calling COM methods and properties from Groovy
-* Passing Values by Reference (in-out) - how to let methods change the value of passed-in arguments
-* COM Events - support for COM events
-* All About Arrays - UNDER CONSTRUCTION
+* [[The Least You Need to Know about COM]] - how not to crash the JVM or lock your process
+* [[COM Data Types in Scriptom]] - supported types and conversions in Java, VB6, and VB.NET
+* [[COM Methods and Properties in Scriptom]] - calling COM methods and properties from Groovy
+* [[Passing Values by Reference (in-out)]] - how to let methods change the value of passed-in arguments
+* [[COM Events]] - support for COM events
+* [[All About Arrays]] - UNDER CONSTRUCTION
 
 # Articles
 
-* Getting Started with COM - Tips for exploring COM libraries, finding documentation, etc.
-* Bridging the Gap Between Java and .NET with Groovy and Scriptom - Implement FIPS 140-1 compliant SHA-1 in Java with Groovy, Scriptom, and Visual Basic.NET.
-* Juixe TechKnow - A short Microsoft Outlook example.
-* Siebel - Siebel "business component" programming
+* [[Getting Started with COM]] - Tips for exploring COM libraries, finding documentation, etc.
+* [[Bridging the Gap Between Java and .NET with Groovy and Scriptom]] - Implement FIPS 140-1 compliant SHA-1 in Java with Groovy, Scriptom, and Visual Basic.NET.
+* [Juixe TechKnow](http://juixe.com/techknow/index.php/2006/08/08/com-scripting-with-groovy/) - A short Microsoft Outlook example.
+* [Siebel](http://jbrazile.blogspot.com/2008/03/siebel-com-programming-with-groovy.html) - Siebel "business component" programming
 
 # Examples
 
