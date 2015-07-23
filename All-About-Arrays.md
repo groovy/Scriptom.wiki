@@ -1,1 +1,1 @@
-TBD
+This article is under construction. You can find a good example of using an org.codehaus.groovy.scriptom.SafeArray in the ExcelReport.groovy example. This example demonstrates reading the value of a multi-cell Range as a 2-dimensional array (much faster than accessing the cells individually).
